@@ -1,37 +1,29 @@
-<h1 data-importer="text" align="center">Hi, Welcome!👋</h1>
+<h6 data-importer="text" align="left"># Brian, 21<br><br>Information Systems student at UFSM, Brazil.<br>Focusing on front-end and back-end development, aiming to become a full stack developer.<br><br>Studying: Python, C, PHP, HTML/CSS<br><br>I build systems and small projects to learn.</h6>
 
 ###
 
-<h2 data-importer="text" align="center">👨‍💻 Who am I?</h2>
-
-###
-
-<p data-importer="text" align="left">🇧🇷 Information Systems student from Brazil, currently studying at UFSM.<br><br>I'm learning my way through programming, mostly working with C, Java, PHP, HTML and CSS. My goal is to become a Full Stack Developer.<br><br>🔭 What I'm up to<br><br>-  Exploring programming concepts<br>- Learning Java and experimenting with web development.<br>- Building small projects as I learn.<br>- Working toward becoming a Full Stack Developer.</p>
-
-###
-
-<h2 data-importer="text" align="center">🛠️ What tools do I use?</h2>
+<h2 data-importer="text" align="center">tools I use:</h2>
 
 ###
 
 <div data-importer="techs" align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" height="35" alt="vscode logo"  />
+  <img src="https://skillicons.dev/icons?i=github" height="35" alt="github logo"  />
+  <img width="50" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="35" alt="vscode logo"  />
+  <img width="50" />
+  <img src="https://skillicons.dev/icons?i=py" height="35" alt="python logo"  />
   <img width="50" />
   <img src="https://skillicons.dev/icons?i=c" height="35" alt="c logo"  />
   <img width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" height="35" alt="java logo"  />
+  <img src="https://skillicons.dev/icons?i=php" height="35" alt="php logo"  />
   <img width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="35" alt="php logo"  />
+  <img src="https://skillicons.dev/icons?i=html" height="35" alt="html5 logo"  />
   <img width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain-wordmark.svg" height="35" alt="html5 logo"  />
+  <img src="https://skillicons.dev/icons?i=css" height="35" alt="css logo"  />
   <img width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain-wordmark.svg" height="35" alt="css logo"  />
+  <img src="https://skillicons.dev/icons?i=django" height="35" alt="django logo"  />
   <img width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="35" alt="git logo"  />
-  <img width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="35" alt="laravel logo"  />
-  <img width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original-wordmark.svg" height="35" alt="sqlite logo"  />
+  <img src="https://skillicons.dev/icons?i=sqlite" height="35" alt="sqlite logo"  />
 </div>
 
 ###
@@ -44,15 +36,12 @@
 
 ###
 
-<h2 data-importer="text" align="left">📫 How to reach me?</h2>
+<h2 data-importer="text" align="center">social:</h2>
 
 ###
 
-<div data-importer="socials" align="left">
-  <a href="brianlucasvianna@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=-%20Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="gmail logo"  />
-  </a>
-  <a href="linkedin.com/in/brianvianna0000001/" target="_blank">
+<div data-importer="socials" align="center">
+  <a href="https://www.linkedin.com/in/brianvianna0000001/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=-%20LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="linkedin logo"  />
   </a>
   <a href="https://www.instagram.com/brianl.vianna/" target="_blank">
