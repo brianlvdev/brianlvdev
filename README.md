@@ -1,4 +1,4 @@
-<h6 data-importer="text" align="left"># Brian, 21<br><br>Information Systems student at UFSM, Brazil.<br>Focusing on front-end and back-end development, aiming to become a full stack developer.<br><br>Studying: Python, C, PHP, HTML/CSS<br><br>I build systems and small projects to learn.</h6>
+<h6 data-importer="text" align="left"># Brian, 21<br><br>Information Systems student at UFSM, Brazil.<br>Focusing on front-end and back-end development, aiming to become a full stack developer.<br><br>Studying: Python, C, PHP, Laravel, GO, HTML/CSS<br><br>I build systems and small projects to learn.</h6>
 
 ###
 
